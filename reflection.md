@@ -11,4 +11,3 @@
 - How to write the best commit messages  
 
 > This is a blockquote example.  
-> It’s a way to highlight or call out text in Markdown.
